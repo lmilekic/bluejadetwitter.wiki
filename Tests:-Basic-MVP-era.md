@@ -1,4 +1,3 @@
-## Basic, MVP-era ##
 These are tests done on the basic versions of bluejade that haven't had specific scaling platforms utilized (puma, REDIS, caching, etc.)
 
 #### continuous 1-time loads ####
