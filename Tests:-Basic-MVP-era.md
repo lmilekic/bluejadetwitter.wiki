@@ -8,30 +8,30 @@ note: please perform each test 3 times, and write the 3 test results in like so:
 1 minute, clients per test
 test | clients | trial 1 | trial 2 | trial 3 | average
 ---- | ---- | ---- | ---- | ---- | ---- |
-a | 250 |  |  | | |
-b | 500 |  |  | | |
-c | 1000 |  |  | | |
+a | 250 | | | |
+b | 500 | | | |
+c | 1000 | | | |
 
 #### continuous non-stop loads: light ####
 3 minutes, maintain client load
 test | clients | trial 1 | trial 2 | trial 3 | average
 ---- | ---- | ---- | ---- | ---- | ---- |
-a | 250 |  |  | | |
-b | 500 |  |  | | |
-c | 1000 |  |  | | |
+a | 250 | | | |
+b | 500 | | | |
+c | 1000 | | | |
 
 #### continuous non-stop loads: medium ####
 2 minutes, maintain client load
 test | clients | trial 1 | trial 2 | trial 3 | average
 ---- | ---- | ---- | ---- | ---- | ---- |
-a | 250 |  |  | | |
-b | 500 |  |  | | |
-c | 1000 |  |  | | |
+a | 250 | | | |
+b | 500 | | | |
+c | 1000 | | | |
 
 #### continuous non-stop loads: heavy ####
 1 minute, maintain client load
 test | clients | trial 1 | trial 2 | trial 3 | average
 ---- | ---- | ---- | ---- | ---- | ---- |
-a | 250 |  |  | | |
-b | 500 |  |  | | |
-c | 1000 |  |  | | |
+a | 250 | | | |
+b | 500 | | | |
+c | 1000 | | | |
