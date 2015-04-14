@@ -1,4 +1,3 @@
-## puma update ##
 These are tests done after switching from the default WEBrick server to puma, which can handle concurrency and threading.
 
 #### continuous 1-time loads ####
