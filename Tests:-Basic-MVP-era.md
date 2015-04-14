@@ -1,6 +1,7 @@
 These are tests done on the basic versions of bluejade that haven't had specific scaling platforms utilized (puma, REDIS, caching, etc.)
 
 note: please perform each test 3 times, and write the 3 test results in like so:
+
 `1234ms, 0.0% // 1234ms, 0.0% // 1234ms, 0.0%`
 
 #### continuous 1-time loads ####
