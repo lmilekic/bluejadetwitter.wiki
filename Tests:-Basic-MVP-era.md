@@ -9,7 +9,7 @@ note: please perform each test 3 times, and write the 3 test results in like so:
 
 test | clients | trial 1 | trial 2 | trial 3 | average
 ---- | ---- | ---- | ---- | ---- | ----
-a | 250 | x | x | x | x 
+a | 250 | 341ms, 0.0% | 265ms, 0.0% | 277ms, 0.0% | 294ms, 0.0%
 b | 500 | x | x | x | x 
 c | 1000 | x | x | x | x 
 
