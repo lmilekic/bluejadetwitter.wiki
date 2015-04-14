@@ -2,38 +2,40 @@ These are tests done after switching from the default WEBrick server to puma, wh
 
 note: please perform each test 3 times, and write the 3 test results in like so:
 
-`1234ms, 0.0% // 1234ms, 0.0% // 1234ms, 0.0%`
+`1234ms, 0.0%`
 
 #### continuous 1-time loads ####
-test | clients | time | test type | results | average
----- | ---- | ---- | ---- | ---- | ---- |
-a | 1-250 | 1 minute | clients per test | |
-b | 1-500 | 1 minute | clients per test | |
-c | 1-1000 | 1 minute | clients per test | |
+1 minute, clients per test
+
+test | clients | trial 1 | trial 2 | trial 3 | average
+---- | ---- | ---- | ---- | ---- | ----
+a | 250 | x | x | x | x 
+b | 500 | x | x | x | x 
+c | 1000 | x | x | x | x 
 
 #### continuous non-stop loads: light ####
-test | clients | time | test type | results | average
----- | ---- | ---- | ---- | ---- | ---- |
-a | 100 | 3 minutes | maintain client load | |
-b | 200 | 3 minutes | maintain client load | |
-c | 300 | 3 minutes | maintain client load | |
-d | 400 | 3 minutes | maintain client load | |
-e | 500 | 3 minutes | maintain client load | |
+3 minutes, maintain client load
+
+test | clients | trial 1 | trial 2 | trial 3 | average
+---- | ---- | ---- | ---- | ---- | ----
+a | 250 | x | x | x | x 
+b | 500 | x | x | x | x 
+c | 1000 | x | x | x | x 
 
 #### continuous non-stop loads: medium ####
-test | clients | time | test type | results | average
----- | ---- | ---- | ---- | ---- | ---- |
-a | 100 | 2 minutes | maintain client load | |
-b | 200 | 2 minutes | maintain client load | |
-c | 300 | 2 minutes | maintain client load | |
-d | 400 | 2 minutes | maintain client load | |
-e | 500 | 2 minutes | maintain client load | |
+2 minutes, maintain client load
+
+test | clients | trial 1 | trial 2 | trial 3 | average
+---- | ---- | ---- | ---- | ---- | ----
+a | 250 | x | x | x | x 
+b | 500 | x | x | x | x 
+c | 1000 | x | x | x | x 
 
 #### continuous non-stop loads: heavy ####
-test | clients | time | test type | results | average
----- | ---- | ---- | ---- | ---- | ---- |
-a | 100 | 1 minute | maintain client load | |
-b | 200 | 1 minute | maintain client load | |
-c | 300 | 1 minute | maintain client load | |
-d | 400 | 1 minute | maintain client load | |
-e | 500 | 1 minute | maintain client load | |
+1 minute, maintain client load
+
+test | clients | trial 1 | trial 2 | trial 3 | average
+---- | ---- | ---- | ---- | ---- | ----
+a | 250 | x | x | x | x 
+b | 500 | x | x | x | x 
+c | 1000 | x | x | x | x 
