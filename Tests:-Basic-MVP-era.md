@@ -7,9 +7,9 @@ note: please perform each test 3 times, and write the 3 test results in like so:
 #### continuous 1-time loads ####
 test | clients | time | test type | results | average
 ---- | ---- | ---- | ---- | ---- | ---- |
-a | 1-250 | 1 minute | clients per test | |
-b | 1-500 | 1 minute | clients per test | |
-c | 1-1000 | 1 minute | clients per test | |
+a | 250 | 1 minute | clients per test | |
+b | 500 | 1 minute | clients per test | |
+c | 1000 | 1 minute | clients per test | |
 
 #### continuous non-stop loads: light ####
 test | clients | time | test type | results | average
