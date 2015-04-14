@@ -43,6 +43,7 @@ c | 1000 | ms, 0.0% | ms, 0.0% | ms, 0.0% | ms, 0.0%
 #### continuous 1-time loads ####
 1 minute, clients per test
 
+test | clients | trial 1 | trial 2 | trial 3 | average
 ---- | ---- | ---- | ---- | ---- | ----
 a | 250 | ms, 0.0% | ms, 0.0% | ms, 0.0% | ms, 0.0%
 b | 500 | ms, 0.0% | ms, 0.0% | ms, 0.0% | ms, 0.0%
